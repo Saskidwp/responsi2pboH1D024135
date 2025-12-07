@@ -1,0 +1,15 @@
+Pertanyaan Refleksi
+Setelah menyelesaikan kode, jawab pertanyaan berikut:
+
+Apa yang dimaksud dengan constructor overloading dalam pemrograman berorientasi objek?
+Bagaimana cara Java membedakan constructor yang memiliki nama sama namun parameter berbeda?
+Apa perbedaan antara mengakses variabel secara langsung (misalnya: objek.variabel = nilai) dengan menggunakan method setter?
+Jelaskan konsep encapsulation dan bagaimana method dapat membantu melindungi data dalam sebuah class!
+Mengapa constructor tidak memiliki return type, bahkan tidak menggunakan kata kunci void?
+
+Jawaban
+1. Constructor overloading adalah kondisi ketika sebuah class memiliki lebih dari satu constructor dengan nama yang sama tetapi jumlah atau tipe parameternya berbeda. Pada program ini, class BarangMusik memiliki tiga constructor untuk kondisi data barang yang berbeda-beda.
+2. Java membedakan constructor yang namanya sama dengan melihat jumlah parameter, tipe data parameter, dan urutan parameter. Selama kombinasi parameternya berbeda, Java tetap bisa menentukan constructor mana yang dipanggil.
+3. Mengakses variabel secara langsung berarti mengubah nilai atribut tanpa perantara, misalnya objek.harga = 10000. Sedangkan dengan setter, perubahan dilakukan melalui method seperti ubahHarga(). Setter lebih aman karena kita bisa memberi aturan atau validasi sebelum nilai diubah.
+4. Encapsulation adalah konsep membungkus data agar tidak bisa diakses langsung dari luar class. Pada program ini, variabel seperti kode, nama, harga, dan stok dibuat private sehingga hanya bisa diubah melalui method. Hal ini membuat data lebih aman dan terkontrol.
+5. Constructor tidak memiliki return type karena tugasnya bukan mengembalikan nilai, melainkan untuk membentuk atau menginisialisasi objek. Jika constructor memakai return type, maka ia akan dianggap sebagai method biasa, bukan sebagai constructor.

@@ -1,0 +1,15 @@
+Setelah anda menyelesaikan kode, tolong jawab pertanyaan dibawah ini ya =
+
+
+1. Apa tujuan utama adanya interface dalam pemrograman berorientasi objek, dan bagaimana interface membantu menciptakan kontrak perilaku?
+2. Mengapa interface dapat memiliki banyak implementasi, dan apa makna konseptual dari kemampuan tersebut dalam desain sistem?
+3. Apa perbedaan mendasar antara extends dan implements dalam konteks interface, jika dilihat secara konsep tanpa melihat contoh kode?
+4. Apa alasan diperkenalkannya default method dalam interface, dan bagaimana fitur ini memengaruhi keberlangsungan (compatibility) suatu sistem yang sudah berjalan?
+5. Bagaimana konsep multiple interface memperluas fleksibilitas desain tanpa menimbulkan masalah kompleksitas yang biasa muncul pada multiple inheritance?
+
+Jawaban :
+1. Tujuan utama interface dalam OOP adalah mendefinisikan kontrak perilaku yang harus dipenuhi oleh class yang mengimplementasikannya. Interface tidak peduli bagaimana implementasinya dilakukan, yang penting semua method yang dideklarasikan tersedia. Dengan cara ini, interface membantu menyatukan standar perilaku di berbagai class yang berbeda tanpa memaksa mereka memiliki struktur internal yang sama.
+2. Interface bisa memiliki banyak implementasi karena interface hanya berisi definisi method, bukan detail cara kerjanya. Secara konsep, ini berarti satu kontrak perilaku dapat diwujudkan dalam berbagai bentuk sesuai kebutuhan sistem. Misalnya, kontrak “KaryawanKontrak” bisa diimplementasikan oleh ProgrammerMagang, DesainerFreelance, atau posisi lain dengan aturan gaji masing-masing, tetapi tetap mengikuti tanda tangan method yang sama.
+3. Secara konsep, extends digunakan untuk mewarisi perilaku dan struktur dari satu class atau interface ke turunan langsungnya. implements digunakan oleh class untuk menyatakan bahwa dia memenuhi kontrak yang ditentukan oleh interface. Dengan kata lain, extends lebih dekat ke pewarisan “bentuk dan isi”, sedangkan implements adalah pernyataan bahwa class menyediakan implementasi nyata dari method-method yang dijanjikan di interface.
+4. Default method diperkenalkan di interface agar interface bisa berkembang (misalnya menambah method baru) tanpa memaksa seluruh implementasi lama langsung diubah. Dengan adanya default method, interface bisa menyediakan implementasi standar sehingga class yang sudah ada tetap kompatibel. Hal ini menjaga backward compatibility sistem yang sudah berjalan, sambil tetap memungkinkan penambahan fitur di masa depan.
+5. Konsep multiple interface memungkinkan satu class mengimplementasikan lebih dari satu kontrak perilaku sekaligus, misalnya ProgrammerMagang yang sekaligus KaryawanKontrak dan AksesSistem. Ini memperluas fleksibilitas desain karena kita bisa mengombinasikan beberapa peran tanpa terkena masalah klasik multiple inheritance (seperti diamond problem). Hal ini terjadi karena interface hanya membawa kontrak method, bukan state dan implementasi konkret, sehingga tidak menimbulkan konflik pewarisan seperti pada multiple inheritance class.

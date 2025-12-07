@@ -1,0 +1,24 @@
+Pertanyaan Refleksi
+Setelah menyelesaikan kode, jawab pertanyaan berikut:
+
+Jelaskan perbedaan antara fungsi (function) dan prosedur (procedure) dalam pemrograman berorientasi objek.
+Mengapa penting menggunakan konstanta (final variables) dalam suatu kelas? Apa keuntungannya?
+Apa yang terjadi jika kita mencoba mengubah nilai suatu konstanta setelah objek dibuat? Berikan contoh.
+Bagaimana cara mendefinisikan konstanta dalam bahasa Java?
+
+Jawaban
+1. Perbedaan fungsi dan prosedur dalam OOP:
+Fungsi adalah method yang mengembalikan nilai, misalnya double atau int, sehingga hasil perhitungan bisa dipakai lagi di bagian lain program. Contohnya di kode ini adalah hitungBMI() dan hitungKalori() yang masing-masing mengembalikan nilai desimal. Prosedur adalah method yang tidak mengembalikan nilai (tipe void) dan hanya menjalankan aksi tertentu, misalnya mencetak ke layar. Contoh prosedur di sini adalah tampilKategori() dan tampilInfo().
+2. Pentingnya menggunakan konstanta (final variables) dalam kelas:
+Konstanta dipakai untuk nilai yang seharusnya tetap dan tidak boleh diubah sembarangan, misalnya faktor aktivitas standar dari tim medis. Dengan menjadikannya final, kita mencegah bug akibat perubahan nilai yang tidak sengaja. Selain itu, kode jadi lebih jelas karena programmer lain langsung paham bahwa nilai tersebut bersifat tetap dan menjadi acuan di seluruh perhitungan.
+3. Apa yang terjadi jika mencoba mengubah konstanta setelah objek dibuat:
+Jika kita mencoba mengubah nilai variabel yang dideklarasikan sebagai final, program tidak akan bisa dikompilasi. Compiler akan memberikan error. Misalnya pada objek Pengguna p, kalau kita menulis:
+p.faktorAktivitas = 1.5;
+maka akan muncul pesan error kurang lebih “cannot assign a value to final variable faktorAktivitas” yang artinya nilai konstanta tersebut tidak boleh diganti.
+4. Cara mendefinisikan konstanta dalam bahasa Java:
+Konstanta di Java didefinisikan dengan menambahkan kata kunci final pada deklarasi variabel. Jika nilainya sama untuk semua objek, biasanya juga ditambah static dan namanya ditulis dengan huruf kapital. Contohnya:
+final double faktorAktivitas = 1.2;
+atau dalam bentuk umum:
+public static final double PI = 3.14159;
+public static final int MAKSIMAL_SKOR = 100;
+Pada kode ini, faktor aktivitas dideklarasikan sebagai final double sehingga nilainya selalu 1.2.

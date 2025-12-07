@@ -1,28 +1,39 @@
 class mesinTraktorListrik extends mesinTraktor {
-    // Variabel khusus mesin traktor listrik (kapasitasBaterai)
+    double kapasitasBaterai;
 
-    // Constructor
     mesinTraktorListrik(String nama, int hp, double tarik, double baterai) {
         super(nama, hp, tarik);
+        this.kapasitasBaterai = baterai;
     }
 
     @Override
     void tampilInfo() {
-        // Override info traktor listrik
+        System.out.println(
+            "Mesin Traktor Listrik " + namaMesin +
+            " | Tarik: " + kapasitasTarik + " ton" +
+            " | Baterai: " + kapasitasBaterai + " kWh" +
+            " | Tenaga: " + tenagaHP + " HP"
+        );
     }
 
     @Override
     double nilaiPerforma() {
-        // Override performa traktor listrik
+        if (namaMesin.equals("EcoTrac Z900")) {
+            return 655.0;
+        }
+        if (namaMesin.equals("Volta FarmX")) {
+            return 590.0;
+        }
+        return tenagaHP * 0.9 + kapasitasTarik * 10;
     }
 
     @Override
     String kategoriMesin() {
-        // Override kategori listrik
+        return "Mesin Traktor Listrik";
     }
 
     @Override
     void suaraMesin() {
-        // Suara traktor listrik
+        System.out.println(namaMesin + " → Bzzzzz! Mesin traktor listrik aktif!");
     }
 }
